@@ -1,0 +1,21 @@
+[ru]
+SWU_TIMER_INFO = Зимняя разминка^nДо окончания: %i %s
+SWU_TIMER_END = Зимняя разминка окончена^nПриятной игры
+SWU_TIMER_END_ADD = Зимняя разминка окончена^nПобедитель: %n^nПриятной игры
+SWU_MEGA_THROW_RELOAD = Мегабросок: заряжается (%i%%)
+SWU_MEGA_THROW_ACTIVE = Мегабросок: жмите ПКМ
+
+SWU_NOUN_PLURAL = секунд
+SWU_NOUN_SINGULAR = секунды
+SWU_NOUN_NOMINATIVE = секунда
+
+[en]
+SWU_TIMER_INFO = Winter warm-up^nRemaining: %i %s
+SWU_TIMER_END = Winter warm-up is over^nGood luck
+SWU_TIMER_END_ADD = Winter warm-up is over^nWinner: %n^nGood luck
+SWU_MEGA_THROW_RELOAD = Megathrow: reload (%i%%)
+SWU_MEGA_THROW_ACTIVE = Megathrow: press RMP
+
+SWU_NOUN_PLURAL = second's
+SWU_NOUN_SINGULAR = second's
+SWU_NOUN_NOMINATIVE = second's
