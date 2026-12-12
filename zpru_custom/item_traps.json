@@ -1,0 +1,25 @@
+{
+	"max_bought_per_round": 5,
+	"max_planted_per_player": 5,
+	"max_total": 24,
+	"ammo_reward": 2,
+	"trigger_radius": 50.0,
+	"marker_radius": 600.0,
+	"spare_time": 2.0,
+	"min_gap": 60.0,
+	"chat_command": "/traps",
+	"plant_sound": "weapons/c4_plant.wav",
+	"color": "warning",
+	"sprite": "sprites/ledglow.spr",
+
+	"bury":     { "name": "Trap: Bury",     "cost": 8,  "enabled": true, "duration": 6.0 },
+	"slap":     { "name": "Trap: Slap",     "cost": 2,  "enabled": true, "health_fraction": 0.5, "power": 300.0 },
+	"death":    { "name": "Trap: Death",    "cost": 15, "enabled": true },
+	"blind":    { "name": "Trap: Blind",    "cost": 10, "enabled": true, "duration": 6.0 },
+	"slow":     { "name": "Trap: Slow",     "cost": 5,  "enabled": true, "duration": 8.0, "speed": 0.5 },
+	"math":     { "name": "Trap: Math",     "cost": 7,  "enabled": true, "duration": 15.0, "max_number": 20 },
+	"drug":     { "name": "Trap: Drug",     "cost": 10, "enabled": true, "duration": 10.0 },
+	"hiccup":   { "name": "Trap: Hiccup",   "cost": 8,  "enabled": true, "duration": 15.0, "interval_min": 1.0, "interval_max": 3.0, "jump": 260.0 },
+	"goggles":  { "name": "Trap Goggles",   "cost": 5,  "enabled": true },
+	"immunity": { "name": "Trap Immunity",  "cost": 8,  "enabled": true }
+}

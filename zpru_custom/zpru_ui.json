@@ -1,0 +1,19 @@
+{
+	"palette": {
+		"human":   [150, 210, 230],
+		"zombie":  [230, 160, 100],
+		"reward":  [230, 190, 70],
+		"warning": [220, 80, 70],
+		"neutral": [235, 235, 235]
+	},
+	"zones": {
+		"top_left":     { "x": 0.01, "y": 0.30 },
+		"top_centre":   { "x": -1.0, "y": 0.22 },
+		"low_centre":   { "x": -1.0, "y": 0.78 },
+		"right_middle": { "x": 0.82, "y": 0.55 },
+		"left_middle":  { "x": 0.01, "y": 0.45 },
+		"crosshair":    { "x": -1.0, "y": 0.56 },
+		"summary":      { "x": -1.0, "y": 0.34 }
+	},
+	"glow_max": 15
+}

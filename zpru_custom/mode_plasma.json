@@ -1,0 +1,37 @@
+{
+	"zp_name": "Plasma Mode",
+	"chance": 20,
+	"min_players": 0,
+	"allow_respawn": false,
+	"show_hud": true,
+	"sounds": true,
+	"start_sounds": ["ambience/3dmstart.wav"],
+
+	"plasma": {
+		"health": 0,
+		"health_per_player": 100,
+		"speed": 0.95,
+		"gravity": 1.25,
+		"damage_mult": 1.0,
+		"weapon": "weapon_m249",
+		"bp_ammo": 200,
+		"weapon_lock": true,
+		"unlimited_clip": true,
+		"models": ["leet", "sas"]
+	},
+
+	"fx": {
+		"glow": true,
+		"glow_amount": 15,
+		"aura": true,
+		"aura_radius": 40,
+		"tracer": true,
+		"kill_fx": true,
+		"explode_on_impact": true,
+		"explode_radius": 100.0,
+		"explode_damage": 20,
+		"start_flash_alpha": 60,
+		"sprite": "sprites/ledglow.spr",
+		"color": "zombie"
+	}
+}

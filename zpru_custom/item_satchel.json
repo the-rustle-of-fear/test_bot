@@ -1,0 +1,19 @@
+{
+	"item_name": "Satchel Charge",
+	"cost": 15,
+	"charges_per_purchase": 1,
+	"max_carried": 3,
+	"max_planted": 3,
+	"damage": 1000.0,
+	"radius": 300.0,
+	"knockback": 400.0,
+	"lifetime": 120.0,
+	"distance": 40.0,
+	"dot_scale": 0.5,
+	"use_keys": true,
+	"detonate_on_death": true,
+	"shake": true,
+	"explode_sound": "weapons/c4_explode1.wav",
+	"color": "warning",
+	"sprite": "sprites/ledglow.spr"
+}

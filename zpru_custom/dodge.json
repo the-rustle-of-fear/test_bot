@@ -1,0 +1,18 @@
+{
+	"humans": true,
+	"zombies": true,
+	"forward": true,
+	"back": true,
+	"left": true,
+	"right": true,
+	"tap_window": 0.25,
+	"force": 1250.0,
+	"lift": 320.0,
+	"cooldown": 0.5,
+	"ground_only": true,
+	"hud": true,
+	"trail": true,
+	"sound": "",
+	"color": "human",
+	"sprite": "sprites/ledglow.spr"
+}

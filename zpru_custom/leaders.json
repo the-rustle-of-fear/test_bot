@@ -1,0 +1,9 @@
+{
+	"kills": true,
+	"infections": true,
+	"damage": true,
+	"list_size": 1,
+	"hold": 8.0,
+	"compact_above": 1000,
+	"color": "reward"
+}

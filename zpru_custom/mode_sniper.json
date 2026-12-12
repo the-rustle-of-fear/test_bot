@@ -1,0 +1,42 @@
+{
+	"zp_name": "Sniper Mode",
+	"chance": 20,
+	"min_players": 0,
+	"allow_respawn": false,
+	"show_hud": true,
+	"sounds": true,
+	"start_sounds": [],
+
+	"sniper": {
+		"health": 0,
+		"health_per_player": 100,
+		"speed": 0.95,
+		"gravity": 0.75,
+		"weapon": "weapon_awp",
+		"bp_ammo": 30,
+		"weapon_lock": true,
+		"one_shot": false,
+		"damage_mult": 3.0,
+		"models": ["leet", "sas"]
+	},
+
+	"hook": {
+		"enabled": true,
+		"range": 600.0,
+		"speed": 600.0,
+		"stop_distance": 60.0,
+		"cooldown": 3.0
+	},
+
+	"fx": {
+		"glow": true,
+		"glow_amount": 15,
+		"aura": true,
+		"aura_radius": 20,
+		"beam": true,
+		"kill_fx": true,
+		"start_flash_alpha": 60,
+		"sprite": "sprites/ledglow.spr",
+		"color": "reward"
+	}
+}

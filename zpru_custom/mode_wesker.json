@@ -1,0 +1,36 @@
+{
+	"zp_name": "Wesker Mode",
+	"chance": 20,
+	"min_players": 0,
+	"allow_respawn": false,
+	"show_hud": true,
+	"sounds": true,
+	"start_sounds": ["ambience/3dmbridge.wav"],
+
+	"wesker": {
+		"health": 0,
+		"health_per_player": 100,
+		"speed": 1.1,
+		"gravity": 0.9,
+		"damage_mult": 2.5,
+		"weapon": "weapon_deagle",
+		"bp_ammo": 35,
+		"weapon_lock": true,
+		"clip_size": 7,
+		"refill_on_kill": true,
+		"heal_on_kill": 25,
+		"models": ["leet", "sas"]
+	},
+
+	"fx": {
+		"color": "warning",
+		"glow": true,
+		"glow_amount": 15,
+		"aura": true,
+		"aura_radius": 30,
+		"tracer": true,
+		"kill_fx": true,
+		"start_flash_alpha": 60,
+		"sprite": "sprites/ledglow.spr"
+	}
+}

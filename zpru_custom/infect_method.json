@@ -1,0 +1,10 @@
+{
+	"respawn_delay": 5.0,
+	"only_zombie_kills": false,
+	"at_death_spot": true,
+	"show_countdown": true,
+	"marker": true,
+	"only_modes": [],
+	"color": "zombie",
+	"sprite": "sprites/ledglow.spr"
+}

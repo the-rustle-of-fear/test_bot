@@ -1,0 +1,31 @@
+{
+	"every_rounds": 3,
+	"min_players": 1,
+	"options": 18,
+	"vote_time": 15.0,
+	"round_end_delay": 2.0,
+	"apply_delay": 1.0,
+	"allow_random": true,
+	"skip_last_winner": true,
+
+	"modes": [
+		{ "id": "sniper",       "zp_name": "Sniper Mode" },
+		{ "id": "assassin",     "zp_name": "Assassin Mode" },
+		{ "id": "nightcrawler", "zp_name": "NightCrawler Mode" },
+		{ "id": "plasma",       "zp_name": "Plasma Mode" },
+		{ "id": "dragon",       "zp_name": "Dragon Mode" },
+		{ "id": "knifer",       "zp_name": "Knifer Mode" },
+		{ "id": "wesker",       "zp_name": "Wesker Mode" },
+		{ "id": "spy",          "zp_name": "Spy Mode" },
+		{ "id": "bombardier",   "zp_name": "Bombardier Mode" },
+		{ "id": "armedplague",  "zp_name": "Armed Plague Mode" },
+		{ "id": "ffa",          "zp_name": "FFA Mode" },
+		{ "id": "infection",    "zp_name": "Infection Mode" },
+		{ "id": "multi",        "zp_name": "Multiple Infection Mode" },
+		{ "id": "swarm",        "zp_name": "Swarm Mode" },
+		{ "id": "plague",       "zp_name": "Plague Mode" },
+		{ "id": "nemesis",      "zp_name": "Nemesis Mode" },
+		{ "id": "survivor",     "zp_name": "Survivor Mode" },
+		{ "id": "armageddon",   "zp_name": "Armageddon Mode" }
+	]
+}

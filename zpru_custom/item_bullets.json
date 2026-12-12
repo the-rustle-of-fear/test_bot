@@ -1,0 +1,10 @@
+{
+	"spare_nemesis": true,
+	"tracer": true,
+	"tracer_width": 4,
+	"hit_fx": true,
+	"sprite": "sprites/ledglow.spr",
+
+	"fire":  { "name": "Flame Bullets", "cost": 50, "enabled": true, "duration": 3.0, "chance": 1.0, "color": "zombie" },
+	"frost": { "name": "Frost Bullets", "cost": 75, "enabled": true, "duration": 1.0, "chance": 1.0, "refreeze_gap": 2.0, "color": "human" }
+}

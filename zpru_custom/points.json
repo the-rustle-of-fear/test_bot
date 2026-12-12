@@ -1,0 +1,8 @@
+{
+	"admin_flag": "l",
+	"delete_radius": 128.0,
+	"marker_radius": 1500.0,
+	"max_per_kind": 64,
+	"marker_color": "reward",
+	"sprite": "sprites/ledglow.spr"
+}

@@ -1,0 +1,125 @@
+{
+	"zp_name": "Bombardier Mode",
+	"chance": 20,
+	"min_players": 0,
+	"allow_respawn": false,
+	"show_hud": true,
+	"sounds": true,
+	"start_sounds": ["ambience/dog4.wav"],
+
+	"bombardier": {
+		"health": 0,
+		"health_per_player": 1500,
+		"speed": 1.0,
+		"gravity": 0.8,
+		"kill_explode": false,
+		"immune_frost": false,
+		"immune_fire": false,
+		"bomb_fuse": 1.5,
+		"bomb_cooldown": 6.0,
+		"psy_cooldown": 8.0,
+		"blast_radius": 320,
+		"kill_radius": 160,
+		"blast_damage": 80,
+		"knockback": 300,
+		"explode_sound": "weapons/c4_explode1.wav",
+		"bomb_carrier": "he",
+		"psy_carrier": "flash",
+		"imit_carrier": "smoke",
+		"strip_knife": true,
+		"models": ["zombie_source"]
+	},
+
+	"damage_effects": {
+		"explode": {
+			"enabled": false,
+			"weight": 25,
+			"radius": 320.0,
+			"kill_radius": 160.0,
+			"damage": 80,
+			"knockback": 300
+		},
+		"fire": {
+			"enabled": false,
+			"weight": 20,
+			"duration": 3.0,
+			"radius": 320.0
+		},
+		"push": {
+			"enabled": false,
+			"weight": 15,
+			"radius": 400.0,
+			"force": 900
+		},
+		"poison": {
+			"enabled": true,
+			"weight": 5,
+			"duration": 8.0,
+			"damage": 40,
+			"min_hp": 1,
+			"radius": 600.0
+		},
+		"cluster": {
+			"enabled": true,
+			"weight": 15,
+			"radius": 320.0,
+			"count": 5
+		}
+	},
+
+	"psycho_effects": {
+		"frost": {
+			"enabled": false,
+			"weight": 25,
+			"duration": 2.0,
+			"radius": 320.0
+		},
+		"blind": {
+			"enabled": false,
+			"weight": 25,
+			"duration": 3.0,
+			"radius": 320.0
+		},
+		"disarm": {
+			"enabled": true,
+			"weight": 25,
+			"duration": 5.0,
+			"radius": 400.0
+		},
+		"flare": {
+			"enabled": false,
+			"weight": 25,
+			"duration": 15.0,
+			"radius": 400.0
+		}
+	},
+
+	"smoke_effects": {
+		"imitator": {
+			"enabled": true,
+			"weight": 60,
+			"cooldown": 15.0,
+			"duration": 20.0,
+			"radius": 300.0,
+			"skip_bots": false,
+			"human_models": ["gsg9", "urban", "sas", "gign", "spetsnaz", "guerilla", "militia", "arctic"],
+			"zombie_models": ["zombie_source"]
+		},
+		"teleport": {
+			"enabled": true,
+			"weight": 40
+		}
+	},
+
+	"fx": {
+		"color": "zombie",
+		"glow": false,
+		"glow_amount": 3,
+		"aura": false,
+		"aura_radius": 10,
+		"bomb_trail": false,
+		"shake": false,
+		"start_flash_alpha": 60,
+		"sprite": "sprites/ledglow.spr"
+	}
+}

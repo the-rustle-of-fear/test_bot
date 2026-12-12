@@ -1,0 +1,13 @@
+{
+	"zp_name": "FFA Mode",
+	"chance": 10,
+	"min_players": 2,
+	"friendly_fire": true,
+	"human_hp": 100,
+	"human_armor": 100,
+	"weapons_pool": ["ak47", "m4a1", "awp", "deagle", "mp5navy", "famas", "galil", "sg552", "aug"],
+	"start_sounds": ["ambience/the_horror3"],
+	"fx": {
+		"flash_alpha": 80
+	}
+}

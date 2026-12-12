@@ -1,0 +1,19 @@
+{
+	"item_name": "Sandbag",
+	"cost": 6,
+	"bags_per_purchase": 2,
+	"max_carried": 4,
+	"max_per_player": 3,
+	"max_total": 12,
+	"place_with_use": true,
+	"require_duck": true,
+	"distance": 64.0,
+	"width": 96.0,
+	"depth": 16.0,
+	"height": 64.0,
+	"health": 400.0,
+	"lifetime": 90.0,
+	"color": "human",
+	"sprite": "sprites/ledglow.spr",
+	"model": "models/w_backpack.mdl"
+}

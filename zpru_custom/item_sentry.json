@@ -1,0 +1,22 @@
+{
+	"item_name": "Sentry Gun",
+	"cost": 27,
+	"kits_per_purchase": 1,
+	"max_carried": 2,
+	"max_per_player": 2,
+	"max_total": 8,
+	"upgrade_cost_2": 20,
+	"upgrade_cost_3": 30,
+	"use_spray_key": true,
+	"build_time": 2.0,
+	"range": 700.0,
+	"upgrade_range": 90.0,
+	"distance": 64.0,
+	"explode_sound": "weapons/sg_explode.wav",
+	"fire_sound": "",
+	"sprite": "sprites/ledglow.spr",
+
+	"level1": { "health": 550,  "damage": 50,  "hit_chance": 0.5,  "fire_interval": 0.3,  "search_interval": 1.0, "color": "human" },
+	"level2": { "health": 1100, "damage": 100, "hit_chance": 0.65, "fire_interval": 0.25, "search_interval": 0.6, "color": "reward" },
+	"level3": { "health": 2200, "damage": 170, "hit_chance": 0.75, "fire_interval": 0.2,  "search_interval": 0.3, "color": "warning" }
+}

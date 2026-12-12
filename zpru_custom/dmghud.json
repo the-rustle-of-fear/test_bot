@@ -1,0 +1,12 @@
+{
+	"humans_hit_zombies": true,
+	"zombies_hit_humans": true,
+	"humans_hit_humans": true,
+	"zombies_hit_zombies": true,
+	"show_kills": true,
+	"window": 1.2,
+	"hold": 1.5,
+	"compact_above": 1000,
+	"color": "reward",
+	"kill_color": "warning"
+}

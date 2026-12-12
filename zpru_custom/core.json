@@ -1,0 +1,6 @@
+{
+	"apply_overrides": true,
+	"overrides_file": "zpru_overrides.cfg",
+	"overrides_delay": 3.0,
+	"test_access": "l"
+}

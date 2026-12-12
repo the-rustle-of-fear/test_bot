@@ -1,0 +1,38 @@
+{
+	"zp_name": "Knifer Mode",
+	"chance": 20,
+	"min_players": 0,
+	"allow_respawn": false,
+	"show_hud": true,
+	"sounds": true,
+	"start_sounds": [],
+	"knifer": {
+		"health": 0,
+		"health_per_player": 1000,
+		"speed": 0.95,
+		"gravity": 0.75,
+		"one_hit": false,
+		"stab_damage": 1000,
+		"slash_damage": 5,
+		"slash_knockback": 9800.0,
+		"regen_amount": 2,
+		"regen_interval": 1.0,
+		"slash_speed": 2.78,
+		"stab_speed": 1.0,
+		"weapon_lock": true,
+		"view_model": "models/v_knife_r.mdl",
+		"weapon_model": "",
+		"models": ["leet", "sas"]
+	},
+	"fx": {
+		"glow": true,
+		"glow_amount": 15,
+		"aura": true,
+		"aura_radius": 20,
+		"lightning": true,
+		"hit_sparks": true,
+		"start_flash_alpha": 60,
+		"sprite": "sprites/ledglow.spr",
+		"color": "neutral"
+	}
+}

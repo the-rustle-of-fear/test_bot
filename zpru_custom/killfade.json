@@ -1,0 +1,12 @@
+{
+	"killer": true,
+	"nearby": false,
+	"nearby_radius": 600,
+	"nearby_scale": 0.5,
+	"alpha": 40,
+	"headshot_alpha": 70,
+	"fade": 0.5,
+	"hold": 0.1,
+	"min_interval": 0.4,
+	"color": "human"
+}

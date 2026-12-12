@@ -1,0 +1,34 @@
+{
+	"zp_name": "Spy Mode",
+	"chance": 20,
+	"min_players": 0,
+	"allow_respawn": false,
+	"show_hud": true,
+	"sounds": true,
+	"start_sounds": ["ambience/3dmthrill.wav"],
+
+	"spy": {
+		"health": 0,
+		"health_per_player": 60,
+		"speed": 1.0,
+		"gravity": 1.0,
+		"damage_mult": 2.0,
+		"weapon": "weapon_m3",
+		"bp_ammo": 32,
+		"weapon_lock": true,
+		"invisibility_alpha": 15,
+		"reveal_time": 1.3,
+		"reveal_on_fire": true,
+		"blink_limit": 2,
+		"blink_cooldown": 12.0,
+		"blink_range": 700,
+		"blink_sound": "ambience/chimes.wav",
+		"models": ["leet", "sas"]
+	},
+
+	"fx": {
+		"color": "neutral",
+		"start_flash_alpha": 60,
+		"sprite": "sprites/ledglow.spr"
+	}
+}

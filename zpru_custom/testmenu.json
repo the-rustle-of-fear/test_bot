@@ -1,0 +1,6 @@
+{
+	"bind_key": "F4",
+	"chat_command": "/ztest",
+	"mode_prefix": "zpru_test_mode_",
+	"start_arg": "start"
+}

@@ -1,0 +1,49 @@
+{
+	"zp_name": "Dragon Mode",
+	"chance": 20,
+	"min_players": 0,
+	"allow_respawn": false,
+	"show_hud": true,
+	"sounds": true,
+
+	"start_sounds": [
+		"ambience/flameburst1.wav"
+	],
+
+	"dragon": {
+		"health": 0,
+		"health_per_player": 1200,
+		"speed": 1.05,
+		"gravity": 0.5,
+		"damage_mult": 2.0,
+		"kill_explode": true,
+
+		"fly_speed": 320.0,
+		"fly_time": 6.0,
+		"fly_regen": 0.4,
+		"fly_regen_delay": 2.0,
+		"fly_key": "jump",
+		"fire_key": "attack2",
+
+		"freeze_distance": 1000,
+		"freeze_radius": 150,
+		"freeze_cooldown": 7.0,
+		"freeze_time": 3.0,
+		"freeze_damage": 25.0,
+
+		"fire_sound": "ambience/flameburst1.wav",
+		"claw_model": "",
+		"models": [
+			"arctic"
+		]
+	},
+
+	"fx": {
+		"glow": true,
+		"glow_amount": 15,
+		"start_flash_alpha": 60,
+		"sprite": "sprites/ledglow.spr",
+		"color": "zombie",
+		"freeze_color": "human"
+	}
+}

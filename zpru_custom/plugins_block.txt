@@ -1,0 +1,40 @@
+; ZPRU custom layer - what to add to addons/amxmodx/configs/plugins-zplague.ini
+; There are THREE places. Do not put everything in one block.
+;
+; ===== PLACE A: the very TOP of the file (above zp50_core) =====
+zpru_core.amxx
+;
+; ===== PLACE B: AFTER zp50_gamemodes and ABOVE zp50_ambience_sounds (game modes only) =====
+; If a mode is listed below zp50_ambience_sounds, ZP stops with "Invalid index N (count: N)".
+zpru_mode_sniper.amxx
+zpru_mode_assassin.amxx
+zpru_mode_nightcrawler.amxx
+zpru_mode_plasma.amxx
+zpru_mode_dragon.amxx
+zpru_mode_knifer.amxx
+zpru_mode_wesker.amxx
+zpru_mode_spy.amxx
+zpru_mode_bombardier.amxx
+;zpru_mode_armedplague.amxx
+; ===== PLACE C: the END of the file, below ALL zp50_* plugins and below ZP's grenade plugins =====
+; Order inside this block matters only where noted.
+zpru_testmenu.amxx
+zpru_points.amxx
+zpru_nocrosshair.amxx
+zpru_dmghud.amxx
+zpru_leaders.amxx
+zpru_killfade.amxx
+zpru_dodge.amxx
+zpru_modevote.amxx
+zpru_infect_method.amxx
+; the level system needs the nvault module; plugins that use zpru_level.inc must come after it
+zpru_level.amxx
+; items: need zp50_items; sentry and traps also need zp50_ammopacks; bullets need ZP's fire/frost grenade plugins
+zpru_item_sandbag.amxx
+zpru_item_confbomb.amxx
+zpru_item_satchel.amxx
+zpru_item_sentry.amxx
+zpru_item_traps.amxx
+zpru_item_bullets.amxx
+; needs zp50_class_nemesis; plugins that call zpru_rocket.inc must come after it
+zpru_boss_rocket.amxx

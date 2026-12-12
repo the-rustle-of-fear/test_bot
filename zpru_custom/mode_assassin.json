@@ -1,0 +1,35 @@
+{
+	"zp_name": "Assassin Mode",
+	"chance": 20,
+	"min_players": 0,
+	"allow_respawn": false,
+	"show_hud": true,
+	"sounds": true,
+	"start_sounds": ["ambience/wolfhowl01.wav", "ambience/wolfhowl02.wav"],
+	"lighting": "b",
+
+	"assassin": {
+		"health": 0,
+		"health_per_player": 2000,
+		"speed": 1.05,
+		"gravity": 0.5,
+		"instant_kill": true,
+		"damage_mult": 2.0,
+		"kill_explode": true,
+		"immune_frost": true,
+		"immune_fire": false,
+		"claw_model": "",
+		"models": ["terror"]
+	},
+
+	"fx": {
+		"color": "warning",
+		"glow": true,
+		"glow_amount": 15,
+		"aura": true,
+		"aura_radius": 20,
+		"lightning": true,
+		"start_flash_alpha": 60,
+		"sprite": "sprites/ledglow.spr"
+	}
+}

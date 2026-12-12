@@ -1,0 +1,17 @@
+{
+	"item_name": "Confused Bomb",
+	"cost": 10,
+	"radius": 200.0,
+	"duration": 15.0,
+	"fuse": 1.5,
+	"explode_on_touch": true,
+	"zombies_as_humans": true,
+	"human_model": "leet",
+	"view_shake": 5.0,
+	"shake_interval": 0.4,
+	"tint_alpha": 90,
+	"markers": true,
+	"explode_sound": "weapons/sg_explode.wav",
+	"color": "neutral",
+	"sprite": "sprites/ledglow.spr"
+}

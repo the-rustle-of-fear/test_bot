@@ -1,0 +1,28 @@
+{
+	"zp_name": "Armed Plague Mode",
+	"chance": 14,
+	"min_players": 4,
+	"allow_respawn": false,
+	"show_hud": true,
+	"sounds": true,
+	"start_sounds": ["ambience/the_horror3"],
+	"mode": {
+		"zombie_ratio": 0.5,
+		"human_hp": 250,
+		"human_armor": 150,
+		"human_helmet": true,
+		"zombie_hp": 250,
+		"zombie_armor": 150,
+		"zombie_helmet": true,
+		"zombie_speed": 1.0,
+		"zombie_gravity": 0.8
+	},
+	"weapons": {
+		"primary_pool": ["ak47", "m4a1", "awp", "sg552", "aug", "galil", "famas"],
+		"secondary_pool": ["glock18", "usp", "p228", "fiveseven", "deagle"]
+	},
+	"fx": {
+		"color": "warning",
+		"start_flash_alpha": 80
+	}
+}
